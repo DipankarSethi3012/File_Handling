@@ -1,0 +1,4 @@
+Adding my first logAdding my second logAdding my first log
+Adding my second log
+2025-09-04T12:57:19.7465292 | Adding my first log
+2025-09-04T12:57:19.7610475 | Adding my second log
